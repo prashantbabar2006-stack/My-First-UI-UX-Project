@@ -4,7 +4,8 @@ My First UI/UX Project
 
 About Project
 
-This is my first UI/UX design project created using Figma.
+![Car Figma Project]
+(Car%20Figma%20Project.png)
 
 Project Details
 
